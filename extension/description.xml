@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+  <identifier value="de.riefenstahl.ki-sidebar"/>
+  <version value="@VERSION@"/>
+  <dependencies>
+    <d:OpenOffice.org-minimal-version value="4.0" d:name="OpenOffice.org 4.0"/>
+  </dependencies>
+  <display-name>
+    <name lang="de">KI-Sidebar</name>
+    <name lang="en">AI Sidebar</name>
+  </display-name>
+  <publisher>
+    <name lang="de" xlink:href="https://github.com/riefenstahllegal/libreoffice-ki-sidebar">Riefenstahl Legal</name>
+  </publisher>
+  <icon>
+    <default xlink:href="icons/extension.png"/>
+  </icon>
+  <extension-description>
+    <src lang="de" xlink:href="description/desc_de.txt"/>
+    <src lang="en" xlink:href="description/desc_en.txt"/>
+  </extension-description>
+</description>

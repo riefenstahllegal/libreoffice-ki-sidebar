@@ -1,0 +1,1 @@
+KI-Assistent in der Seitenleiste von Writer und Calc: Chat mit dem Dokument, Schnellaktionen (Zusammenfassen, Umformulieren, Klausel prüfen, Antwort entwerfen), Übernahme als Ersetzung, Einfügung, Kommentar oder nachverfolgte Änderung. Anbieter: Langdock, OpenRouter, Anthropic, OpenAI, Gemini, Mistral, Ollama, LM Studio. API-Schlüssel im macOS-Schlüsselbund.
