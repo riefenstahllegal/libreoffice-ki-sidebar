@@ -1,0 +1,1 @@
+AI assistant in the Writer and Calc sidebar: chat with the document, quick actions, and write results back as replacement, insertion, comment or tracked change. Providers: Langdock, OpenRouter, Anthropic, OpenAI, Gemini, Mistral, Ollama, LM Studio. API keys stored in the macOS Keychain.
